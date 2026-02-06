@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Data
+*.parquet
+output/
+*.db
+*.sqlite3
+
+# Models / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+*.log
